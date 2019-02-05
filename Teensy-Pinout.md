@@ -4,6 +4,9 @@ Currently, this "shield" is being developed around the Teensy 3.2 development bo
 
 ## RGBW/UV Header
 
+The RGBW header is able to control +12V RGBW or RGBUV strips.  Connecting +5V strips to this header will result in
+not actually having a functioning LED strip or strips.
+
 | Digital Pin | Schem Pin | Label | Description |
 |:-:|:-:|:--|:--|
 | `3`  | `5`  | `RGB_R_PWM` | The PWM signal controlling the red channel on the RGBW header |
