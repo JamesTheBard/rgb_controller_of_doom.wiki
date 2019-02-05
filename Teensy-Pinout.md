@@ -30,6 +30,8 @@ number.  Since we only have 4 ARGB headers, the other 4 data pins created by the
 
 All fan functions are provided by the `ADT7470` fan controller IC which means most everything is controlled via I2C.  Also, there are four pins dedicated for switching between 3-pin and 4-pin mode via the `FAN_3PIN_ENABLE_X` pins.
 
+Data sheet for the `ADT7470`: https://www.analog.com/media/en/technical-documentation/data-sheets/adt7470.pdf
+
 ### I2C Pins
 
 The `ADT7470`'s address is `0x2F`, and can operate on the I2C bus with a clock frequency up to 400KHz.
