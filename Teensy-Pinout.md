@@ -32,6 +32,8 @@ All fan functions are provided by the `ADT7470` fan controller IC which means mo
 
 ### I2C Pins
 
+The `ADT7470`'s address is `0x2F`, and can operate on the I2C bus with a clock frequency up to 400KHz.
+
 | Digital Pin | Schem Pin | Label | Description |
 |:--:|:-:|:--|:--|
 | `18` | `25` | `I2C_BUS_CLOCK` | The clock for the I2C bus |
@@ -39,9 +41,14 @@ All fan functions are provided by the `ADT7470` fan controller IC which means mo
 
 ### 3-pin Fan Enable Pins
 
+All fan headers default to 4-pin PWM operations.  The fan PWM duty cycle is set via I2C, and in 4-pin mode it goes to the fourth pin on the 4-pin header.  In 3-pin mode, the fourth pin is disabled and the PWM signal is used to modulate the 12V rail via the ground.
+
 | Digital Pin | Schem Pin | Label | Description |
 |:--:|:-:|:--|:--|
 | `1`  | `3`  | `FAN_3PIN_ENABLE_1` | Enable 3-pin PWM mode on fan header 1 |
 | `11` | `13` | `FAN_3PIN_ENABLE_2` | Enable 3-pin PWM mode on fan header 2 |
 | `13` | `20` | `FAN_3PIN_ENABLE_3` | Enable 3-pin PWM mode on fan header 3 |
 | `15` | `22` | `FAN_3PIN_ENABLE_4` | Enable 3-pin PWM mode on fan header 4 |
+
+## 10K Sensors
+
