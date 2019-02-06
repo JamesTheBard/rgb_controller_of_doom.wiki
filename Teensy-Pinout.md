@@ -56,3 +56,11 @@ All fan headers default to 4-pin PWM operations.  The fan PWM duty cycle is set 
 
 ## 10K Sensors
 
+There's nothing really special about 10K sensors.  Add one thermistor + one 10kR resistor + one analog pin and you've basically got a working temperature data source.
+
+| Analog Pin | Schem Pin | Label | Description |
+|:-:|:-:|:-|:-|
+| `2` | `23` | `10K_SENSOR_1` | Pin for 10K sensor 1 |
+| `3` | `24` | `10K_SENSOR_2` | Pin for 10K sensor 2 |
+| `8` | `29` | `10K_SENSOR_3` | Pin for 10K sensor 3 |
+| `9` | `30` | `10K_SENSOR_4` | Pin for 10K sensor 4 |
