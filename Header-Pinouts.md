@@ -27,7 +27,7 @@ Each addressable RGB header uses [Molex SL connector](https://www.molex.com/mole
 
 Pins 2 and 3 carry the same information for convenience as this allows a simple pinout for the WS2813 LEDs.
 
-More information about the header being used can be found [here](https://www.molex.com/pdm_docs/sd/015913044_sd.pdf).
+More information about the header (PN: 15-91-3044) being used can be found [here](https://www.molex.com/pdm_docs/sd/015913044_sd.pdf).
 
 | Pin | Provides |
 |:-:|:--|
