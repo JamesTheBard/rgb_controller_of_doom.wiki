@@ -23,7 +23,18 @@ The power connector is part of Molex's Micro-Fit line.  The receptacle is the Mi
 
 # ARGB Headers
 
-Will update soon
+Each addressable RGB header uses [Molex SL connector](https://www.molex.com/molex/products/family?key=sl_connectors&channel=products&chanName=family&pageTitle=Introduction) line.  This is the same connector that Corsair uses on their RGB products.  They are **not** compatible with Corsair products without using an adaptor as the pinouts are different.
+
+Pins 2 and 3 carry the same information for convenience as this allows a simple pinout for the WS2813 LEDs.
+
+More information about the header being used can be found [here](https://www.molex.com/pdm_docs/sd/015913044_sd.pdf).
+
+| Pin | Provides |
+|:-:|:--|
+| 1 | +5V |
+| 2 | Data |
+| 3 | Data (Backup) |
+| 4 | GND |
 
 # RGBW Header
 
