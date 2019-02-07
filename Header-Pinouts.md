@@ -38,4 +38,12 @@ More information about the header (PN: 15-91-3044) being used can be found [here
 
 # RGBW Header
 
-Will update soon
+This will be one 4-pin Molex KK-series PCB header.  It's not fancy, but will work perfectly well for what I need it to.  Also known as "standard pin headers".
+
+| Pin | Provides |
+|:-:|:--|
+| 1 | +12V |
+| 2 | Green |
+| 3 | Red | 
+| 4 | Blue |
+| 5 | White/UV |
