@@ -21,7 +21,7 @@ The power connector is part of Molex's Micro-Fit line.  The receptacle is the Mi
 | 4 | GND |
 | 5 | +12V |
 
-# ARGB Headers
+# Addressable RGB Headers
 
 Each addressable RGB header uses [Molex SL connector](https://www.molex.com/molex/products/family?key=sl_connectors&channel=products&chanName=family&pageTitle=Introduction) line.  This is the same connector that Corsair uses on their RGB products.  They are **not** compatible with Corsair products without using an adaptor as the pinouts are different.
 
